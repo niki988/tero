@@ -7,6 +7,12 @@ try {
   if (savedOrder && savedOrder.status === "demo-not-submitted") {
     confirmationTitle.textContent = "Simulação concluída";
     confirmationMessage.textContent = "Nenhuma encomenda foi enviada e nenhum pagamento foi processado. Os dados usados nesta simulação permanecem apenas neste navegador.";
+    if (typeof window.trackTeroEvent === "function") {
+      window.trackTeroEvent("order_simulated", {
+        currency: "EUR",
+        value: typeof savedOrder.subtotal === "number" ? savedOrder.subtotal : undefined
+      });
+    }
   } else {
     confirmationTitle.textContent = "Não existe uma simulação concluída";
     confirmationMessage.textContent = "Volte ao menu para iniciar uma nova demonstração de encomenda.";

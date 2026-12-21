@@ -4,7 +4,6 @@ const teroOrganization = {
   name: "TERO",
   url: "https://tero.pt/",
   email: "terorestauracao@outlook.com",
-  telephone: "+351932102709",
   areaServed: [
     { "@type": "City", name: "Aveiro" },
     { "@type": "City", name: "Ílhavo" }

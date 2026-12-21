@@ -2459,3 +2459,156 @@ svg {
     padding-bottom: 145px;
   }
 }
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.hero-actions .btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.weekly-menu {
+  margin: 0 0 1.25rem;
+  padding: 1.2rem;
+  border: 1px solid var(--border);
+  background: #fff;
+}
+
+.weekly-menu h2 {
+  margin: 0 0 0.4rem;
+  font-size: 1.2rem;
+}
+
+.weekly-menu p {
+  margin: 0;
+}
+
+.catalogue-next-step {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.faq-list details {
+  padding: 1rem 0;
+  border-bottom: 1px solid #d5d5d5;
+}
+
+.faq-list summary {
+  color: #33452f;
+  cursor: pointer;
+  font-family: "Sora", "Segoe UI", sans-serif;
+  font-weight: 600;
+}
+
+.faq-list details p {
+  margin: 0.75rem 0 0;
+}
+
+.faq-list a,
+.article-content a:not(.btn),
+.blog-card a:not(.btn) {
+  color: #33452f;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.blog-list {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.blog-card {
+  padding: 1.25rem;
+  border: 1px solid #d5d5d5;
+  background: #f5f5f5;
+}
+
+.blog-card h2 {
+  margin: 0.25rem 0 0.5rem;
+  font-size: 1.25rem;
+}
+
+.blog-card > p {
+  margin: 0 0 0.65rem;
+}
+
+.article-content h2 {
+  margin-top: 2rem;
+}
+
+.article-image-placeholder {
+  min-height: 220px;
+  margin: 1.25rem 0;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: #e8e8e8;
+  color: #333;
+  text-align: center;
+}
+
+.article-content li {
+  margin-bottom: 0.45rem;
+}
+
+.analytics-consent-banner {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  left: 1rem;
+  z-index: 600;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem;
+  border: 2px solid #111;
+  background: #fff;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.2);
+}
+
+.analytics-consent-banner p {
+  max-width: 760px;
+  margin: 0;
+}
+
+.analytics-consent-banner a {
+  text-decoration: underline;
+}
+
+.analytics-consent-banner > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+:focus-visible {
+  outline: 3px solid #111;
+  outline-offset: 3px;
+}
+
+@media (max-width: 720px) {
+  .hero-actions {
+    display: grid;
+    justify-items: start;
+  }
+
+  .weekly-menu {
+    padding: 1rem;
+  }
+
+  .analytics-consent-banner {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}

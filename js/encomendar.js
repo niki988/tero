@@ -148,6 +148,9 @@ document.getElementById("checkoutButton").addEventListener("click", () => {
     setTimeout(() => document.getElementById("toast").classList.remove("show"), 1800);
     return;
   }
+  if (typeof window.trackTeroEvent === "function") {
+    window.trackTeroEvent("begin_checkout");
+  }
   window.location.href = "localizacao.html";
 });
 document.getElementById("drawerCheckout").addEventListener("click", () => {

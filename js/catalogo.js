@@ -1,5 +1,20 @@
 const products = window.teroProducts;
 let selectedCategory = "Todos";
+let cart = window.loadTeroCart();
+
+document.getElementById("weeklyMenuTitle").textContent = window.teroWeeklyMenu.label;
+document.getElementById("weeklyMenuText").textContent = window.teroWeeklyMenu.message;
+const weeklyMenuItems = document.getElementById("weeklyMenuItems");
+const weeklyItems = window.teroWeeklyMenu.items;
+
+if (weeklyItems.length) {
+  weeklyItems.forEach((item) => {
+    const listItem = document.createElement("li");
+    listItem.textContent = item;
+    weeklyMenuItems.append(listItem);
+  });
+  weeklyMenuItems.hidden = false;
+}
 
 function renderProducts() {
   const grid = document.getElementById("catalogueGrid");
@@ -8,9 +23,10 @@ function renderProducts() {
     : products.filter((product) => product.category === selectedCategory);
 
   grid.innerHTML = filtered.map((product) => {
+    const quantity = cart.find((item) => item.id === product.id)?.quantity || 0;
     return `
       <article class="dish-card">
-        <div class="dish-image dish-image-placeholder" role="img" aria-label="Imagem provisória de ${product.name}">
+        <div class="dish-image dish-image-placeholder" role="img" aria-label="${product.name}; fotografia real por adicionar">
           <span aria-hidden="true">${product.icon}</span>
         </div>
         <div class="dish-details">
@@ -18,7 +34,7 @@ function renderProducts() {
           <h2>${product.name}</h2>
           <p class="dish-description">${product.description}</p>
           <details class="dish-info">
-            <summary>Informação provisória</summary>
+            <summary>Ingredientes e alergénios (a validar)</summary>
             <dl>
               <div><dt>Ingredientes</dt><dd>${product.ingredients}</dd></div>
               <div><dt>Alergénios</dt><dd>${product.allergens}</dd></div>
@@ -28,12 +44,26 @@ function renderProducts() {
           </details>
           <div class="dish-card-footer">
             <strong>${window.formatTeroPrice(product.price)}</strong>
+            <button type="button" class="btn btn-primary add-catalogue-product" data-product-id="${product.id}">
+              ${quantity ? `Adicionar · ${quantity}` : "Adicionar à encomenda"}
+            </button>
           </div>
         </div>
       </article>
     `;
   }).join("");
 
+  grid.querySelectorAll(".add-catalogue-product").forEach((button) => {
+    button.addEventListener("click", () => {
+      const productId = button.dataset.productId;
+      const item = cart.find((entry) => entry.id === productId);
+      if (item) item.quantity += 1;
+      else cart.push({ id: productId, quantity: 1 });
+      localStorage.setItem("teroCart", JSON.stringify(cart));
+      document.getElementById("catalogueFeedback").textContent = `${products.find((product) => product.id === productId).name} adicionado à encomenda demonstrativa.`;
+      renderProducts();
+    });
+  });
 }
 
 document.querySelectorAll(".category-button").forEach((button) => {

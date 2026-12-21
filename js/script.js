@@ -220,6 +220,9 @@ function bindNewsletter() {
     selectors.newsletterEmbed.hidden = false;
     selectors.newsletterLoadForm.disabled = true;
     selectors.newsletterFeedback.textContent = "O formulário foi solicitado à Brevo. A inscrição só fica concluída depois de submeter o email no formulário.";
+    if (typeof window.trackTeroEvent === "function") {
+      window.trackTeroEvent("newsletter_form_open");
+    }
   });
 }
 

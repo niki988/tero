@@ -7,7 +7,8 @@ const localDataKeys = [
   "teroDeliveryInfo",
   "teroCart",
   "teroCheckoutStep",
-  "teroPendingOrder"
+  "teroPendingOrder",
+  "teroAnalyticsConsent"
 ];
 
 document.getElementById("clearLocalData").addEventListener("click", () => {

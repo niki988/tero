@@ -3,8 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Encomendar | TERO</title>
-  <meta name="description" content="Escolha refeições individuais ou caixas de refeições TERO. Exemplo de encomenda para Aveiro e Ílhavo." />
+  <title>Encomendar Refeições Online em Aveiro e Ílhavo | TERO</title>
+  <meta name="description" content="Escolha refeições individuais ou caixas da proposta TERO e experimente o percurso de encomenda demonstrativo para a área prevista de Aveiro e Ílhavo." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Encomendar refeições online | TERO" />
+  <meta property="og:description" content="Escolha produtos da proposta TERO e experimente o percurso de encomenda demonstrativo." />
+  <meta property="og:image" content="https://tero.pt/assets/tero-social.svg" />
   <meta name="robots" content="noindex, follow" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
@@ -36,11 +40,11 @@
       <div class="catalogue-heading">
         <div>
           <p class="catalogue-kicker">Encomenda</p>
-          <h1>Escolha os seus produtos</h1>
-          <p>O cliente poderá escolher refeições avulsas ou caixas com várias unidades.</p>
+          <h1>Escolhe as tuas refeições</h1>
+          <p>Revê a proposta de menu e adiciona ao carrinho os produtos que queres incluir na simulação.</p>
         </div>
       </div>
-      <p class="provisional-note">Os exemplos usam as faixas do briefing: 9 €–14 € por refeição individual e 42 €–68 € por caixa. Produtos e disponibilidade são provisórios; esta demonstração não aceita encomendas reais.</p>
+      <p class="provisional-note">Os produtos e preços são propostas a validar. Esta demonstração guarda o carrinho apenas neste navegador; não aceita nem envia encomendas reais.</p>
       <nav class="category-navigation" id="categoryNavigation" aria-label="Filtrar produtos">
         <button type="button" class="category-button active" data-category="Todos" aria-pressed="true">Todos</button>
         <button type="button" class="category-button" data-category="Refeições individuais" aria-pressed="false">Refeições individuais</button>
@@ -72,6 +76,8 @@
       <nav aria-label="Informação legal">
         <a href="privacidade.html">Privacidade e cookies</a>
         <a href="termos.html">Termos e condições</a>
+        <a href="faq.html">Perguntas frequentes</a>
+        <a href="blog/index.html">Artigos</a>
       </nav>
     </div>
   </footer>
@@ -102,8 +108,12 @@
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+  <script src="js/analytics-config.js"></script>
+  <script src="js/analytics.js"></script>
   <script src="js/script.js"></script>
+  <script src="js/produtos-proposta.js"></script>
   <script src="js/products.js"></script>
+  <script src="js/seo.js"></script>
   <script src="js/encomendar.js"></script>
 </body>
 </html>

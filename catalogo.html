@@ -3,8 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Catálogo | TERO</title>
-  <meta name="description" content="Consulte exemplos provisórios de refeições preparadas e caixas TERO para entrega em Aveiro e Ílhavo." />
+  <title>Menu de Refeições Prontas em Aveiro e Ílhavo | TERO</title>
+  <meta name="description" content="Veja a proposta de refeições individuais e caixas TERO para Aveiro e Ílhavo. Consulte ingredientes e alergénios antes de escolher o menu (a validar)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Menu e refeições prontas | TERO Aveiro" />
+  <meta property="og:description" content="Consulte a proposta de refeições individuais e caixas semanais para Aveiro e Ílhavo." />
+  <meta property="og:image" content="https://tero.pt/assets/tero-social.svg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -47,11 +53,16 @@
       <div class="catalogue-heading">
         <div>
           <p class="catalogue-kicker">TERO</p>
-          <h1>O nosso catálogo</h1>
-          <p class="catalogue-subtitle">Exemplos provisórios de refeições individuais e caixas.</p>
+          <h1>Refeições individuais prontas e caixas</h1>
+          <p class="catalogue-subtitle">Proposta de menu TERO para Aveiro e Ílhavo. As receitas e a disponibilidade ainda não foram confirmadas.</p>
         </div>
       </div>
-      <p class="provisional-note">Os exemplos usam as faixas do briefing: 9 €–14 € por refeição individual e 42 €–68 € por caixa. Os pratos, ícones, ingredientes, alergénios, disponibilidade e preços finais ainda têm de ser confirmados.</p>
+      <section class="weekly-menu" aria-labelledby="weeklyMenuTitle">
+        <h2 id="weeklyMenuTitle">Menu da semana — editar aqui</h2>
+        <p id="weeklyMenuText">Menu, receitas, fotografias e disponibilidade a validar pelo grupo. Os produtos abaixo são propostas de trabalho, não uma oferta comercial disponível.</p>
+        <ul id="weeklyMenuItems" hidden></ul>
+      </section>
+      <p class="provisional-note">PROPOSTA A VALIDAR PELO GRUPO. Nomes, receitas, ingredientes e preços são exemplos. A informação de alergénios, conservação e preparação não é final e não deve ser usada para uma compra real. Preços ilustrativos dentro das faixas do briefing.</p>
 
       <nav class="category-navigation" id="categoryNavigation" aria-label="Categorias do catálogo">
         <button type="button" class="category-button active" data-category="Todos" aria-pressed="true">Todos</button>
@@ -60,6 +71,8 @@
       </nav>
 
       <section class="catalogue-grid" id="catalogueGrid" aria-live="polite" aria-label="Produtos disponíveis"></section>
+      <p id="catalogueFeedback" class="form-feedback" role="status" aria-live="polite"></p>
+      <p class="catalogue-next-step"><a class="btn btn-primary" href="encomendar.html">Rever a encomenda demonstrativa</a> <a class="text-link" href="faq.html">Como funciona a entrega?</a></p>
     </div>
   </main>
 
@@ -70,6 +83,8 @@
         <ul>
           <li><a href="index.html">Página inicial</a></li>
           <li><a href="catalogo.html">Catálogo</a></li>
+          <li><a href="faq.html">Perguntas frequentes</a></li>
+          <li><a href="blog/index.html">Artigos</a></li>
         </ul>
       </section>
       <section>
@@ -77,6 +92,8 @@
         <ul>
           <li><a href="perfil.html">Perfil</a></li>
           <li><a href="encomendar.html">Encomendar</a></li>
+          <li><a href="faq.html">Como funciona</a></li>
+          <li><a href="blog/index.html">Blog TERO</a></li>
         </ul>
       </section>
       <section>
@@ -133,8 +150,12 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+  <script src="js/analytics-config.js"></script>
+  <script src="js/analytics.js"></script>
   <script src="js/script.js"></script>
+  <script src="js/produtos-proposta.js"></script>
   <script src="js/products.js"></script>
+  <script src="js/seo.js"></script>
   <script src="js/catalogo.js"></script>
 </body>
 </html>

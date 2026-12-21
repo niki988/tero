@@ -3,8 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pagamento | TERO</title>
-  <meta name="description" content="Etapa demonstrativa de pagamento TERO; nenhum pagamento é processado." />
+  <title>Pagamento Demonstrativo de Encomenda Online | TERO</title>
+  <meta name="description" content="Experimente a etapa demonstrativa de pagamento TERO. Não são enviados dados de pagamento, não há métodos ativos e não existe transação. Demonstração." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Pagamento Demonstrativo de Encomenda Online | TERO" />
+  <meta property="og:description" content="O pagamento TERO é apenas uma demonstração: não há métodos ativos nem transações reais." />
+  <meta property="og:image" content="https://tero.pt/assets/tero-social.svg" />
   <meta name="robots" content="noindex, follow" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -64,7 +68,7 @@
 
       <div class="checkout-heading">
         <h1>Pagamento</h1>
-        <p>Esta etapa é demonstrativa. Nenhum método de pagamento está integrado.</p>
+        <p>Este ecrã demonstra uma etapa futura do percurso. Nenhum método está integrado e nenhum pagamento é processado.</p>
       </div>
 
       <div class="payment-layout">
@@ -81,7 +85,7 @@
 
           <section class="checkout-card payment-method-card" aria-labelledby="paymentMethodTitle">
             <h2 id="paymentMethodTitle">Método de pagamento</h2>
-            <p class="payment-method-note">Os métodos apresentados são opções propostas até serem confirmados pela TERO.</p>
+            <p class="payment-method-note">As opções abaixo são apenas ilustrativas. Não introduza dados bancários: não existe pagamento real neste protótipo.</p>
 
             <form id="paymentForm" novalidate>
               <div class="payment-options">
@@ -175,6 +179,8 @@
         <ul>
           <li><a href="perfil.html">Perfil</a></li>
           <li><a href="encomendar.html">Encomendar</a></li>
+          <li><a href="faq.html">Perguntas frequentes</a></li>
+          <li><a href="blog/index.html">Artigos</a></li>
         </ul>
       </section>
       <section>
@@ -230,8 +236,12 @@
     </div>
   </div>
 
+  <script src="js/analytics-config.js"></script>
+  <script src="js/analytics.js"></script>
   <script src="js/script.js"></script>
+  <script src="js/produtos-proposta.js"></script>
   <script src="js/products.js"></script>
+  <script src="js/seo.js"></script>
   <script src="js/pagamento.js"></script>
 </body>
 </html>

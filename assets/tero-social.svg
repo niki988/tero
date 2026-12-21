@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">TERO — refeições preparadas</title>
+  <desc id="description">Proposta de refeições preparadas em Aveiro e Ílhavo.</desc>
+  <rect width="1200" height="630" fill="#e9dfc9"/>
+  <rect x="54" y="54" width="1092" height="522" fill="#52664d"/>
+  <text x="104" y="175" fill="#ffffff" font-family="Arial, sans-serif" font-size="32" letter-spacing="10">TERO</text>
+  <text x="104" y="290" fill="#ffffff" font-family="Arial, sans-serif" font-size="58" font-weight="700">Refeições preparadas</text>
+  <text x="104" y="370" fill="#ffffff" font-family="Arial, sans-serif" font-size="48">em Aveiro e Ílhavo</text>
+  <text x="104" y="470" fill="#ffffff" font-family="Arial, sans-serif" font-size="28">Refeições individuais e caixas semanais</text>
+</svg>

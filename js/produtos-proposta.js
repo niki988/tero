@@ -34,18 +34,6 @@ window.teroProducts = [
     icon: "🍗"
   },
   {
-    id: "refeicao-individual-c",
-    category: "Refeições individuais",
-    name: "Grão-de-bico com espinafres",
-    description: "Proposta sem carne, pensada para uma refeição individual do quotidiano.",
-    ingredients: "Proposta: grão-de-bico, espinafres, tomate, cebola e azeite. Receita por validar.",
-    allergens: "A validar pela receita final e pelos processos de preparação e contaminação cruzada.",
-    storage: "A definir pela equipa responsável pela produção.",
-    preparation: "A definir pela equipa responsável pela produção.",
-    price: 10,
-    icon: "🥣"
-  },
-  {
     id: "refeicao-individual-d",
     category: "Refeições individuais",
     name: "Bacalhau com batata e legumes",
@@ -70,18 +58,6 @@ window.teroProducts = [
     price: 10,
     photo: "assets/img/bife-arroz-vegetais.jpg",
     icon: "🍲"
-  },
-  {
-    id: "refeicao-individual-f",
-    category: "Refeições individuais",
-    name: "Lentilhas com legumes",
-    description: "Proposta de refeição sem carne, com leguminosas e legumes.",
-    ingredients: "Proposta: lentilhas, cenoura, curgete, tomate, cebola e azeite. Receita por validar.",
-    allergens: "A validar pela receita final e pelos processos de preparação e contaminação cruzada.",
-    storage: "A definir pela equipa responsável pela produção.",
-    preparation: "A definir pela equipa responsável pela produção.",
-    price: 10,
-    icon: "🥘"
   },
   {
     id: "caixa-refeicoes-a",

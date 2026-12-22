@@ -19,11 +19,11 @@ if (window.location.pathname.endsWith("/catalogo.html")) {
   const productList = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "Proposta de refeições TERO — a validar pelo grupo",
+    name: "Menu TERO — refeições preparadas Aveiro e Ílhavo",
     itemListElement: window.teroProducts.map((product, index) => ({
       "@type": "ListItem",
       position: index + 1,
-      name: `Proposta a validar: ${product.name}`
+      name: product.name
     }))
   };
   const productListSchema = document.createElement("script");

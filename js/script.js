@@ -1,3 +1,19 @@
+// Modo de equipa: visivel apenas com ?admin=1 na URL (fica guardado no navegador; ?admin=0 desliga).
+(function () {
+  try {
+    const params = new URLSearchParams(window.location.search);
+    if (params.has("admin")) {
+      if (params.get("admin") === "1") localStorage.setItem("teroAdmin", "1");
+      else localStorage.removeItem("teroAdmin");
+    }
+  } catch (error) {
+    console.error("Não foi possível ler o modo de equipa.", error);
+  }
+  if (localStorage.getItem("teroAdmin") === "1") {
+    document.documentElement.classList.add("admin-mode");
+  }
+})();
+
 const selectors = {
   menuToggle: document.getElementById("menuToggle"),
   mobileMenu: document.getElementById("mobileMenu"),

@@ -41,7 +41,7 @@ function renderProducts() {
           <h2>${product.name}</h2>
           <p class="dish-description">${product.description}</p>
           <details class="dish-info">
-            <summary>Ingredientes e alergénios (a validar)</summary>
+            <summary>Ingredientes e alergénios</summary>
             <dl>
               <div><dt>Ingredientes</dt><dd>${product.ingredients}</dd></div>
               <div><dt>Alergénios</dt><dd>${product.allergens}</dd></div>

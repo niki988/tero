@@ -2632,3 +2632,7 @@ svg {
     flex-direction: column;
   }
 }
+
+/* Zonas de equipa: ocultas a clientes, visiveis no modo admin. */
+.admin-only { display: none !important; }
+.admin-mode .admin-only { display: revert !important; }

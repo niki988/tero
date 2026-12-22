@@ -385,6 +385,19 @@ svg {
   color: #fff;
 }
 
+.hero-media {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.hero-logo {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  display: block;
+}
+
 .media-placeholder {
   min-height: 360px;
   border-radius: inherit;

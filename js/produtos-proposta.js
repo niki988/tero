@@ -1,4 +1,5 @@
-// PROPOSTA A VALIDAR PELO GRUPO — receitas, preços, ingredientes e alergénios não são finais.
+// Catálogo validado pelo grupo (22/12): preços €10 (refeições individuais) e €18 (caixas).
+// Fotografias reais do grupo em assets/img. Ingredientes/alergénios/conservação ainda por confirmar com a produção.
 window.teroWeeklyMenu = {
   label: "Menu da semana — editar aqui",
   items: [],
@@ -15,19 +16,21 @@ window.teroProducts = [
     allergens: "A validar pela receita final e pelos processos de preparação e contaminação cruzada.",
     storage: "A definir pela equipa responsável pela produção.",
     preparation: "A definir pela equipa responsável pela produção.",
-    price: 13,
+    price: 10,
+    photo: "assets/img/peixe-vegetais.jpg",
     icon: "🐟"
   },
   {
     id: "refeicao-individual-b",
     category: "Refeições individuais",
-    name: "Frango à Brás — proposta",
+    name: "Frango à Brás",
     description: "Uma interpretação de inspiração portuguesa para uma refeição individual.",
     ingredients: "Proposta: frango, batata, ovo, cebola, azeite e salsa. Receita por validar.",
     allergens: "A validar pela receita final e pelos processos de preparação e contaminação cruzada.",
     storage: "A definir pela equipa responsável pela produção.",
     preparation: "A definir pela equipa responsável pela produção.",
-    price: 12,
+    price: 10,
+    photo: "assets/img/frango-batata-vegetais.jpg",
     icon: "🍗"
   },
   {
@@ -51,7 +54,8 @@ window.teroProducts = [
     allergens: "A validar pela receita final e pelos processos de preparação e contaminação cruzada.",
     storage: "A definir pela equipa responsável pela produção.",
     preparation: "A definir pela equipa responsável pela produção.",
-    price: 14,
+    price: 10,
+    photo: "assets/img/peixe-vegetais.jpg",
     icon: "🐟"
   },
   {
@@ -63,7 +67,8 @@ window.teroProducts = [
     allergens: "A validar pela receita final e pelos processos de preparação e contaminação cruzada.",
     storage: "A definir pela equipa responsável pela produção.",
     preparation: "A definir pela equipa responsável pela produção.",
-    price: 11,
+    price: 10,
+    photo: "assets/img/bife-arroz-vegetais.jpg",
     icon: "🍲"
   },
   {
@@ -87,7 +92,8 @@ window.teroProducts = [
     allergens: "A validar para cada receita e para os processos de preparação da caixa.",
     storage: "A definir pela equipa responsável pela produção.",
     preparation: "A definir pela equipa responsável pela produção.",
-    price: 52,
+    price: 18,
+    photo: "assets/img/caixa-de-carne.jpg",
     icon: "📦"
   },
   {
@@ -99,7 +105,8 @@ window.teroProducts = [
     allergens: "A validar para cada receita e para os processos de preparação da caixa.",
     storage: "A definir pela equipa responsável pela produção.",
     preparation: "A definir pela equipa responsável pela produção.",
-    price: 64,
+    price: 18,
+    photo: "assets/img/caixa-de-carne.jpg",
     icon: "📦"
   }
 ];

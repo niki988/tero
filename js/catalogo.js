@@ -24,10 +24,17 @@ function renderProducts() {
 
   grid.innerHTML = filtered.map((product) => {
     const quantity = cart.find((item) => item.id === product.id)?.quantity || 0;
+    const photo = product.photo
+      ? `<img src="${product.photo}" alt="${product.name}" loading="lazy" width="640" height="480">`
+      : `<span aria-hidden="true">${product.icon}</span>`;
+    const imageClass = product.photo ? "dish-image" : "dish-image dish-image-placeholder";
+    const imageLabel = product.photo
+      ? `${product.name}`
+      : `${product.name}; fotografia real por adicionar`;
     return `
       <article class="dish-card">
-        <div class="dish-image dish-image-placeholder" role="img" aria-label="${product.name}; fotografia real por adicionar">
-          <span aria-hidden="true">${product.icon}</span>
+        <div class="${imageClass}" role="img" aria-label="${imageLabel}">
+          ${photo}
         </div>
         <div class="dish-details">
           <p class="dish-category">${product.category}</p>

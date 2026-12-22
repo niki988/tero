@@ -52,9 +52,12 @@ function renderProducts() {
 
   grid.innerHTML = filteredProducts.map((product) => {
     const quantity = cart.find((item) => item.id === product.id)?.quantity || 0;
+    const photo = product.photo
+      ? `<img src="${product.photo}" alt="${product.name}" loading="lazy" width="640" height="480">`
+      : `<span aria-hidden="true">${product.icon}</span>`;
     return `
       <article class="product-card">
-        <div class="product-image"><span>${product.icon}</span></div>
+        <div class="product-image${product.photo ? " has-photo" : ""}">${photo}</div>
         <div class="product-details">
           <h2>${product.name}</h2>
           <p>${product.description}</p>

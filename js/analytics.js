@@ -1,6 +1,6 @@
 (function () {
   const measurementId = window.TERO_GA4_MEASUREMENT_ID;
-  const validMeasurementId = /^G-[A-Z0-9]+$/.test(measurementId || "");
+  const validMeasurementId = /^(G-|GTM-)[A-Z0-9]+$/.test(measurementId || "");
   let analyticsConsent = "";
   let gtag;
 
